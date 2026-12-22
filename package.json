@@ -1,0 +1,19 @@
+{
+  "name": "ts-rtl-css-auditor",
+  "version": "0.1.0",
+  "description": "Zero-dependency TypeScript CLI linter that catches hardcoded left/right CSS and Tailwind classes that break RTL layouts",
+  "type": "module",
+  "bin": {
+    "rtl-audit": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "tsc && node --test dist/auditor.test.js",
+    "audit:example": "tsc && node dist/cli.js examples"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  }
+}
